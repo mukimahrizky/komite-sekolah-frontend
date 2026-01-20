@@ -71,7 +71,7 @@
         <div class="flex flex-col md:flex-row md:items-center md:justify-between">
           <div>
             <p class="text-slate-400 text-sm mb-1">
-              {{ isAdmin ? 'Nomor Induk Siswa (NIS)' : 'Virtual Account Number' }}
+              {{ isAdmin ? 'Nomor Induk Siswa (NIS)' : 'Nomor Virtual Account' }}
             </p>
 
             <!-- Admin search -->
